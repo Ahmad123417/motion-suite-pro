@@ -123,13 +123,13 @@ Pembaruan **v1.0.5** menghadirkan fungsionalitas penuh Visual Tweaker, durasi ba
 
 ## 🏁 Panduan Singkat Memulai (Quick Start)
 
-1. **Jalankan Installer**: Pasang `Motion-Suite-Pro.Setup.1.0.5.exe` pada sistem Windows Anda.
-2. **Klaim & Aktivasi Lisensi**: Buka aplikasi, salin **Machine ID** Anda di pojok kiri atas. Kunjungi [Formulir Aktivasi Resmi](https://motionsuite-act.duckdns.org/form/c1dc1a25-386b-4780-9e60-454b6201969e) untuk memasukkan nomor invoice Lynk.id dan Machine ID Anda. Masukkan Kunci Lisensi resmi yang dikirim ke email, lalu klik **Validasi** hingga status menjadi **"Aktif"** (Hijau).
+1. **Jalankan Installer**: Unduh installer resmi yang sesuai dengan sistem Anda di [halaman rilis terbaru](https://github.com/Ahmad123417/motion-suite-pro/releases/latest), lalu pasang aplikasinya.
+2. **Klaim & Aktivasi Lisensi**: Ikuti petunjuk pada pesanan Lynk.id. Salin **Machine ID** dari aplikasi dan kirim bersama nomor invoice Lynk.id melalui chat pribadi sesuai petunjuk pesanan. Setelah pesanan diverifikasi, kunci lisensi dikirim secara manual. Masukkan kunci di aplikasi lalu pilih **Validasi**. Jangan unggah invoice, Machine ID, atau kunci lisensi ke Issues atau grup publik.
 3. **Masukkan Gemini API Key**: Ambil API Key gratis di [Google AI Studio](https://aistudio.google.com), masukkan ke panel **Gemini API Key** di sidebar kiri, lalu klik **Simpan**.
 4. **Rancang Animasi**: Masukkan prompt konsep Anda, sesuaikan teks/warna/posisi di **Visual Tweaker Drawer**, dan tonton preview seketika.
 5. **Ekspor Video**: Pilih format **Apple ProRes 4444 (.MOV)** untuk Alpha transparan murni atau **MP4** untuk video solid, atur resolusi hingga **4K**, lalu klik **🚀 Ekspor / Render Video**.
 
-> 📖 **Panduan Cetak Lengkap**: Lihat berkas [user-guide.html](file:///user-guide.html) (atau cetak ke format PDF A4) dan [PETUNJUK_AKTIVASI.txt](file:///PETUNJUK_AKTIVASI.txt) untuk panduan instalasi visual langkah demi langkah.
+> 📖 **Panduan pembeli terbaru**: Gunakan panduan yang tersedia pada pesanan Lynk.id. Jika panduan lama menyebut formulir web, ikuti petunjuk aktivasi manual di atas.
 
 ---
 
@@ -160,7 +160,7 @@ npm run build:win
 
 * **Produk**: Motion Suite Pro (v1.0.5 Production Release)
 * **Distribusi & Lisensi**: Official Lynk.id Store & GitHub Release
-* **Formulir Aktivasi Web**: [https://motionsuite-act.duckdns.org/form/c1dc1a25-386b-4780-9e60-454b6201969e](https://motionsuite-act.duckdns.org/form/c1dc1a25-386b-4780-9e60-454b6201969e)
+* **Aktivasi Lisensi**: Diproses secara manual setelah pesanan diverifikasi. Formulir aktivasi lama tidak digunakan. Ikuti petunjuk pesanan Lynk.id dan gunakan kanal pribadi.
 * **Bantuan & Layanan Pelanggan**:
   - Email Resmi: [ahmadmuslihfarhany46@gmail.com](mailto:ahmadmuslihfarhany46@gmail.com)
   - Telegram Personal: [@ahmadmuslihfarhany](https://t.me/ahmadmuslihfarhany)
