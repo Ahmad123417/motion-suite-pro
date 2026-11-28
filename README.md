@@ -133,29 +133,6 @@ Pembaruan **v1.0.5** menghadirkan fungsionalitas penuh Visual Tweaker, durasi ba
 
 ---
 
-## 🛠️ Pengembangan & Build (Developer Guide)
-
-Bagi pengembang atau tim teknis yang membangun aplikasi dari sumber:
-
-```bash
-# Masuk ke direktori aplikasi desktop
-cd remotion-motion-desktop
-
-# Jalankan pemeriksaan tipe TypeScript
-npm run typecheck
-
-# Jalankan lingkungan pengembangan lokal
-npm run dev
-
-# Bangun berkas bundle aplikasi
-npm run build
-
-# Bangun installer Windows NSIS (.exe)
-npm run build:win
-```
-
----
-
 ## 📄 Lisensi & Dukungan Resmi
 
 * **Produk**: Motion Suite Pro (v1.0.5 Production Release)
